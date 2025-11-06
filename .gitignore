@@ -1,0 +1,9 @@
+# Ignore virtual environment
+.venv
+
+# Ignore python cache
+_pycache_
+data/__pycache__
+
+# Ignore local settings (contains secrets)
+local.settings.json

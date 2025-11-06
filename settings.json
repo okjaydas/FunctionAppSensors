@@ -1,0 +1,19 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "<masked>",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "ADT_URL": "https://digital-twin-blr-society-jay.api.wcus.digitaltwins.azure.net",
+    "TABLE_CONN": "<masked>",
+    "TABLE_NAME": "processedflooddatatable",
+    "IOTHUB_EVENTHUB_CONNECTION_STRING": "<masked>",
+    "AZURE_FUNCTIONS_ENVIRONMENT": "Development",
+    "MOCK_ML_RESPONSE": "false",
+    "ML_ENDPOINT_Regressor": "http://127.0.0.1:5000/predict_regressor",
+    "ML_ENDPOINT_classifier": "http://127.0.0.1:5000/predict_classifier",
+    "MOCK_SLM_RESPONSE": "false",
+    "LOCAL_SLM_ENDPOINT": "http://localhost:1234/v1/chat/completions",
+    "SLM_ENDPOINT": "https://finetuned-model-Nov.eastus2.models.ai.azure.com/",
+    "AZURE_INFERENCE_CREDENTIAL": "<masked>"
+  }
+}

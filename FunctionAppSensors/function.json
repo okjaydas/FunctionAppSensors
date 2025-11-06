@@ -1,0 +1,14 @@
+{
+  "bindings": [
+    {
+      "type": "eventHubTrigger",
+      "direction": "in",
+      "name": "event",
+      "eventHubName": "iothub-ehub-iothubsimu-67189041-407805ce47",
+      "connection": "IOTHUB_EVENTHUB_CONNECTION_STRING",
+      "consumerGroup": "$Default"
+    }
+  ],
+  "scriptFile": "function_app.py",
+  "entryPoint": "main"
+}
